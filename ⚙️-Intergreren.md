@@ -1,0 +1,1 @@
+Voor het intergreren heb ik de heroku CLI gebruikt omdat er een fout was met het verbinden van Github.
